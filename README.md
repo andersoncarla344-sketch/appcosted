@@ -1,7 +1,7 @@
 # Fuel Cost Calculator
 
 Android application ID / namespace:
-`appinventor.ai_jaimalva.Nuskin2`
+`com.fuelbreakcost.fuelbreak`
 
 ## Features
 - Trip fuel cost calculator
@@ -20,10 +20,10 @@ flutter create . --platforms=android
 
 Then verify that the package values remain:
 
-- `android/app/build.gradle.kts`: `namespace` and `applicationId` = `appinventor.ai_jaimalva.Nuskin2`
-- `MainActivity.kt`: package = `appinventor.ai_jaimalva.Nuskin2`
+- `android/app/build.gradle.kts`: `namespace` and `applicationId` = `com.fuelbreakcost.fuelbreak`
+- `MainActivity.kt`: package = `com.fuelbreakcost.fuelbreak`
 
-The provided source files already contain those values. If your Flutter version rewrites Android scaffold files, restore them from this archive.
+The provided source files already contain those values. If your Flutter version rewrites Android scaffold files, restore them from this archives.
 
 ## Run
 ```bash
